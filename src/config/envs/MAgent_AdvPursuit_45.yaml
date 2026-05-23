@@ -1,0 +1,20 @@
+env: "MAgent_AdvPursuit"
+exp_name: MAgent_AdvPursuit_45
+run_name: TAPS_AdvPursuit_45
+
+env_args:
+  global_reward: False
+  map_name: adversarial_pursuit_view8
+  map_size: 45 # 45: 25 agents + 50 preys; 60: 45 agents + 90 preys; 70: 61 agents + 122 preys; 90: 101 agents + 202 preys;
+  max_cycles: 200 # params in marllib: https://github.com/Replicable-MARL/MARLlib/blob/368c6173577d0f9c0ad70fb5b4b6afa12c864c15/marllib/envs/base_env/config/magent.yaml#L28
+  minimap_mode: True
+  pretrained_ckpt: "adv_pursuit.pt"
+
+learner_log_interval: 10000
+log_interval: 50000
+runner_log_interval: 10000
+seed: 0
+test_greedy: True
+test_nepisode: 100
+test_interval: 50000
+t_max: 5050000
